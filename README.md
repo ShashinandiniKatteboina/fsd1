@@ -12,3 +12,6 @@ A simple static website developed using HTML, CSS, and JavaScript.
 ## Technologies Used
 
 - HTML
+- css
+- javascript
+  
